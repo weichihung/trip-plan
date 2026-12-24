@@ -1,149 +1,113 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>七人嘉義行｜2026/12/27–29</title>
-<meta name="description" content="2026年12月27至29日七人嘉義行：北港、新港、故宮南院、阿里山、嘉義市區">
-<style>
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:#f6f3ec;color:#263238;line-height:1.65}
-.wrap{max-width:960px;margin:0 auto;padding:16px 16px 56px}
-a{color:#176b4d}.back{display:inline-block;margin:8px 0 14px;text-decoration:none;font-weight:600}
-.hero{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 10px 32px rgba(0,0,0,.12)}
-.hero img{width:100%;height:420px;object-fit:cover;display:block}
-.hero .overlay{position:absolute;inset:auto 0 0 0;padding:56px 24px 22px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.72))}
-.hero h1{margin:0;font-size:2.2rem}.hero p{margin:6px 0 0}
-.tags{margin-top:10px}.tag{display:inline-block;background:rgba(255,255,255,.9);color:#174c38;border-radius:999px;padding:2px 11px;font-size:.88rem;margin:0 6px 6px 0;font-weight:600}
-section{background:#fff;border-radius:18px;padding:22px;margin-top:18px;box-shadow:0 4px 18px rgba(0,0,0,.06)}
-h2{margin:0 0 6px;font-size:1.45rem}h3{margin:18px 0 6px}
-.muted{color:#607d8b}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.fact{background:#f1f7f3;border-radius:14px;padding:14px}.fact b{display:block;color:#176b4d}
-.photo{width:100%;height:260px;object-fit:cover;border-radius:14px;display:block;margin:14px 0}
-.timeline{list-style:none;margin:14px 0 0;padding:0}
-.timeline li{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:11px 0;border-top:1px solid #eceff1}
-.time{font-weight:700;color:#176b4d;white-space:nowrap}
-.status{display:inline-block;border-radius:999px;padding:1px 9px;font-size:.84rem;font-weight:700}
-.pending{background:#fff3e0;color:#9a5b00}.done{background:#e8f5e9;color:#2e7d32}.walkin{background:#e3f2fd;color:#1565c0}
-.alert{background:#fff8e1;border-left:5px solid #f2a900}
-table{width:100%;border-collapse:collapse}th,td{padding:9px 8px;border-bottom:1px solid #eceff1;text-align:left;vertical-align:top}
-footer{color:#78909c;font-size:.9rem;margin-top:28px}
-@media(max-width:640px){.hero img{height:320px}.hero h1{font-size:1.8rem}.timeline li{grid-template-columns:74px 1fr}.photo{height:200px}}
-</style>
-</head>
-<body>
-<div class="wrap">
-<a class="back" href="index.html">← 旅遊規劃首頁</a>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>嘉義之旅・七人行｜旅遊規劃</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet"><style>
+:root{--bg:#f4f3ee;--card:#fffefb;--text:#1c2420;--muted:#5f6d64;--border:#dddcd2;--primary:#14342b;--on-primary:#f4f3ee;--food:#c65d2e;--warn:#b45309;--warn-bg:#fdf3e3;--sub:#ecebe3}
+@media(prefers-color-scheme:dark){:root{--bg:#101613;--card:#1a211d;--text:#eceee9;--muted:#9fb0a4;--border:#2e3831;--primary:#7fc8a9;--on-primary:#0e241b;--food:#e08a5a;--warn:#f0b35e;--warn-bg:#2b2113;--sub:#232b26}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;font-size:14px;line-height:1.65}
+.wrap{max-width:768px;margin:0 auto;padding:24px 16px 48px}
+h1,h2,h3,.serif{font-family:"Noto Serif TC","Songti TC",serif}
+h1{font-size:30px;margin:8px 0}h2{font-size:24px;margin:0}
+.small{font-size:12.5px;color:var(--muted)}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;margin:16px 0}
+.btn{display:block;width:100%;background:var(--primary);color:var(--on-primary);border:none;border-radius:999px;padding:14px;font-size:15px;font-weight:600;cursor:pointer;text-align:center;text-decoration:none}
+.pill{display:inline-block;background:var(--primary);color:var(--on-primary);border-radius:999px;padding:3px 12px;font-size:12px;font-weight:600}
+.pill.sub{background:var(--sub);color:var(--muted)}
+.back{display:inline-block;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:6px 14px;color:var(--text);text-decoration:none;font-size:13px}
+img.cover{width:100%;object-fit:cover;display:block}
+.place-card{padding:0;overflow:hidden}.place-card img{height:144px}.place-body{padding:18px 20px}
+.grid{display:grid;gap:16px}@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+form.add{display:none;margin-top:16px}form.add.open{display:block}
+label{display:block;font-size:13px;color:var(--muted);margin:12px 0 4px}
+input{width:100%;padding:11px 12px;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text);font-size:14px}
+.row{display:flex;gap:10px;margin-top:16px}.row .btn{flex:1}.btn.ghost{background:var(--sub);color:var(--text)}
+.hero{position:relative;border-radius:16px;overflow:hidden;margin:16px 0}.hero img{height:256px}@media(min-width:640px){.hero img{height:320px}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.72))}
+.hero .cap{position:absolute;left:20px;right:20px;bottom:16px;color:#fff}
+.hero .cap h1{font-size:36px;font-weight:900;margin:2px 0}
+.count{position:absolute;top:14px;right:14px;background:rgba(0,0,0,.45);color:#fff;border-radius:14px;padding:8px 14px;text-align:center}
+.count b{font-size:26px;display:block;line-height:1.1}.count span{font-size:11px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+table{width:100%;border-collapse:collapse}td{padding:8px 0;border-bottom:1px solid var(--border);vertical-align:top}tr:last-child td{border:none}
+.orange{color:var(--food);font-weight:700}
+.day-img{height:176px;border-radius:16px;margin:14px 0}@media(min-width:640px){.day-img{height:224px}}
+.stop{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--border)}.stop:last-child{border:none}
+.time{width:96px;flex:none;font-size:13px;font-weight:700;color:var(--muted)}.time.food{color:var(--food)}
+.stop h3{font-size:16px;font-weight:600;margin:0 0 3px}.stop p{margin:0;color:var(--muted)}
+.caption{font-size:12px;color:var(--muted);margin-top:6px}
+.warn{background:var(--warn-bg);border:1px solid var(--warn);border-radius:16px;padding:18px 20px;margin:16px 0}
+.warn .pill{background:var(--warn);color:#fff}
+.kv{display:flex;gap:14px;padding:7px 0}.kv b{width:80px;flex:none;color:var(--muted);font-weight:600}
+.status{display:flex;gap:8px;margin-top:14px}.status button{flex:1;padding:9px;border-radius:999px;border:1px solid var(--border);background:var(--sub);color:var(--muted);cursor:pointer;font-size:13px}
+.status button.on{background:var(--primary);color:var(--on-primary);border-color:var(--primary);font-weight:700}
+.dashed{border-style:dashed}
+a{color:var(--food)}
+</style></head><body><div class="wrap">
+<div class="head"><a class="back" href="chiayi.html">← 嘉義的行程</a><span class="small">嘉義・第 1 趟行程</span></div>
+<div class="hero"><img class="cover" src="images/alishan.svg" alt="阿里山森林小火車穿過高聳的杉木林"><div class="shade"></div>
+<div class="count" id="count"></div>
+<div class="cap"><div>2026 年 12 月 27 日（日）— 29 日（二）・七人行</div><h1>嘉義之旅</h1><div>市區餐廳為主・一天阿里山・故宮南院看翠玉白菜</div></div></div>
 
-<header class="hero">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/阿里山小火車_Alishan_Forest_Train_-_panoramio.jpg/1280px-阿里山小火車_Alishan_Forest_Train_-_panoramio.jpg" alt="阿里山森林小火車">
-  <div class="overlay">
-    <h1>七人嘉義行</h1>
-    <p>2026/12/27（日）– 12/29（二）｜北港・新港・故宮南院・阿里山・嘉義市區</p>
-    <div class="tags"><span class="tag">12/27 共 7 人</span><span class="tag">12/28 其中 2 人先回台北</span><span class="tag">12/29 剩 5 人</span></div>
-  </div>
-</header>
+<div class="card"><div class="head"><h2 style="font-size:20px">高鐵：三段都已訂</h2><span class="pill">已訂好</span></div>
+<table>
+<tr><td>12/27（日）去程</td><td>台北 08:46 → 嘉義 10:13</td><td class="muted">615 次・7 人・不適用手機取票</td></tr>
+<tr><td>12/28（一）回程</td><td>嘉義 20:00 → 台北 21:39</td><td class="muted">854 次・2 人・尚未取票</td></tr>
+<tr><td>12/29（二）回程</td><td>嘉義 19:32 → 台北 20:59</td><td class="muted">678 次・5 人・不適用手機取票</td></tr></table>
+<p><strong>12/27–29 三天用車都已安排好</strong>，不用再另外找車：12/27 10:13 到高鐵嘉義站後先寄存行李再前往北港（參拜縮短、青松午餐可能約 11:45 到，訂位時先告知），後續北港、新港、故宮南院到市區晚餐都有車，晚餐定案體育館海鮮碳烤 19:00、7 人（電話訂位尚未確認）；12/28 晚上送 2 人去高鐵、12/29 全天 5 人移動與回程拿行李的車也都安排好了。回程分兩批：12/28 先回 2 人、12/29 回 5 人。12/28 民主晚餐 7 人一起吃，2 名回程者 19:15 上車去高鐵嘉義站（約 19:35–19:40 到站）、夜市去不了，留下 5 人續攤；12/29 全天 5 人，行李早上先寄放飯店，晚餐定案嘉義阿岸米糕、約 17:00 開吃、18:00–18:15 吃完，18:20 出發回皇品拿行李、18:40 出發去高鐵，約 19:00 到高鐵嘉義站搭 19:32 的車。住宿已確認是嘉義皇品國際酒店（嘉義市西區自由路 468 號），拿行李的時間就照這間排。</p>
+<p class="orange">去程和 12/29 回程不適用手機取票、12/28 回程尚未取票，出發前記得先把票取好。</p></div>
 
-<section>
-  <h2>行程總覽</h2>
-  <div class="grid">
-    <div class="fact"><b>住宿</b>嘉義皇品國際酒店<br><span class="muted">嘉義市西區自由路 468 號</span></div>
-    <div class="fact"><b>地面交通</b>三天都已安排好車</div>
-    <div class="fact"><b>飲食注意</b>不吃生食；日式料理只吃全熟</div>
-    <div class="fact"><b>人數分流</b>12/27 共 7 人；12/28 晚間 2 人先回台北；12/29 剩 5 人</div>
-  </div>
-  <h3>高鐵</h3>
-  <table>
-    <tr><th>日期</th><th>區間</th><th>車次</th><th>人數</th></tr>
-    <tr><td>12/27（日）</td><td>台北 08:46 → 嘉義 10:13</td><td>615</td><td>7</td></tr>
-    <tr><td>12/28（一）</td><td>嘉義 20:00 → 台北 21:39</td><td>854</td><td>2（先回台北）</td></tr>
-    <tr><td>12/29（二）</td><td>嘉義 19:32 → 台北 20:59</td><td>678</td><td>5</td></tr>
-  </table>
-</section>
+<div class="card"><div class="head"><h2 style="font-size:20px">12/28 阿里山：Klook 包車已訂</h2><span class="pill">已訂好</span></div>
+<p>阿里山私人包車一日遊已經在 Klook 訂好，交通不用再決定：08:30 在嘉義皇品國際酒店上車，18:00 回到飯店，晚餐約 18:30 回市區吃民主火雞肉飯。</p>
+<div class="kv"><b>時間</b><span>2026/12/28（一）08:30–18:00・7 人</span></div>
+<div class="kv"><b>上車地點</b><span>嘉義皇品國際酒店（嘉義市西區自由路 468 號）</span></div>
+<div class="kv"><b>行程</b><span>奮起湖停留約 50 分鐘・阿里山國家森林遊樂區停留約 2 小時 25 分鐘；午餐在奮起湖／園區自理</span></div>
+<div class="kv"><b>營運商</b><span>My Pro Guide</span></div>
+<p class="orange">18:00 回到飯店後，晚餐約 18:30 民主火雞肉飯（見下方清單）。</p></div>
 
-<section>
-  <h2>12/27（日）｜7 人</h2>
-  <p class="muted">北港朝天宮、新港奉天宮、故宮南院，晚上回嘉義市區吃碳烤。</p>
-  <img class="photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Chaotian_Temple_(%E5%8C%97%E6%B8%AF%E6%9C%9D%E5%A4%A9%E5%AE%AE),_Beigang_Township,_Yunlin_County_(Taiwan).jpg/1280px-Chaotian_Temple_(%E5%8C%97%E6%B8%AF%E6%9C%9D%E5%A4%A9%E5%AE%AE),_Beigang_Township,_Yunlin_County_(Taiwan).jpg" alt="北港朝天宮">
-  <ul class="timeline">
-    <li><span class="time">10:13</span><span>抵達嘉義高鐵站，先寄放行李，再前往北港。</span></li>
-    <li><span class="time">上午</span><span><b>北港朝天宮</b>參拜（時間可能縮短）。</span></li>
-    <li><span class="time">約 11:30</span><span><b>午餐：青松餐廳</b>（北港鎮太平路 369 號，約 11:30–13:00，可能約 11:45 抵達）<br><span class="status pending">訂位未確認</span> <span class="muted">電話訂位，尚未確認</span></span></li>
-    <li><span class="time">13:15</span><span><b>新港奉天宮</b>參拜（約 13:15–14:00）。</span></li>
-    <li><span class="time">14:30</span><span><b>故宮南院</b>（約 14:30–17:30）；翠玉白菜在 3 樓 S302，建議先直上看再往下逛。<br><span class="status pending">門票未購買</span> <span class="muted">現場一般參觀券每人 NT$150</span></span></li>
-    <li><span class="time">17:40</span><span>回嘉義高鐵站領行李，約 18:10 到皇品國際酒店 check-in 放行李。</span></li>
-    <li><span class="time">19:00</span><span><b>晚餐：體育館海鮮碳烤</b>（嘉義市東區垂楊路 34 號，17:00–01:00）；只點碳烤與熱炒熟食，不點生魚片；希望坐一樓，二樓為吸菸區。<br><span class="status pending">訂位未確認</span> <span class="muted">僅接受電話訂位，尚未確認</span></span></li>
-    <li><span class="time">晚餐後</span><span>可選：文化路夜市。</span></li>
-  </ul>
-  <img class="photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Southern_Branch_of_the_National_Palace_Museum_main_building_and_zhimei_bridge.jpg/1280px-Southern_Branch_of_the_National_Palace_Museum_main_building_and_zhimei_bridge.jpg" alt="故宮南院主建築與至美橋">
-</section>
+<section class="card"><h2>12/27 週日　北港・新港拜拜＋故宮南院</h2>
+<img class="cover day-img" src="images/beigang.svg" alt="北港朝天宮的廟門與剪黏屋頂">
+<div class="stop"><div class="time">08:46–10:13</div><div><h3>高鐵 615 次：台北 → 嘉義</h3><p>7 人一起搭。不適用手機取票，出發前先取好票。12/27–29 三天用車都已安排好。10:13 抵達高鐵嘉義站後，行李維持在高鐵站寄存，寄好再上車前往北港；這樣北港參拜會縮短、青松午餐可能約 11:45 才到，老大已接受這樣安排。後續北港、新港、故宮南院到市區晚餐都不用再另外找車。</p></div></div><div class="stop"><div class="time">抵達後–11:30</div><div><h3>北港朝天宮</h3><p>早上行李先在高鐵嘉義站寄存再過來，參拜時間會縮短，老大已接受。到達直接先拜媽祖，不要先逛老街，7 人一起上香祈福，拜完直接去青松吃午餐。</p></div></div><div class="stop"><div class="time food">約 11:45–13:00</div><div><h3>青松餐廳</h3><p>這天午餐就選北港的青松餐廳（太平路 369 號），午餐時段 11:30–14:30。因為早上先寄存行李、北港參拜縮短，可能約 11:45 才到，訂位時先告知店家可能晚到；7 人一桌（見下方訂位清單）。</p></div></div><div class="stop"><div class="time">13:15–14:00</div><div><h3>新港奉天宮</h3><p>吃完午餐再往新港，北港到新港車程約 10–15 分鐘，13:15 左右抵達接著拜拜，兩間媽祖廟這天都走完，只是順序改成先北港、午餐後再新港。</p></div></div><div class="stop"><div class="time">14:30–17:30</div><div><h3>故宮南院</h3><p>翠玉白菜 12/8 起移展南院 S302，一路展到 2027/3/7，這趟正好看到。週日展廳開到 18:00，14:30 到還有 3 小時可以慢慢看，逛到約 17:30 出發。</p></div></div><div class="stop"><div class="time">17:40–17:50</div><div><h3>高鐵嘉義站領寄存行李</h3><p>故宮南院逛完先回高鐵嘉義站，約 17:40 抵達，領早上寄存的行李（約 10 分鐘），17:50 出發前往飯店。</p></div></div><div class="stop"><div class="time">18:10–18:40</div><div><h3>皇品國際酒店 check in 放行李</h3><p>約 18:10 到嘉義皇品國際酒店（嘉義市西區自由路 468 號）check in、放行李、稍作休息，18:40 出發去吃晚餐，晚餐定案體育館海鮮碳烤 19:00（電話訂位尚未確認）。</p></div></div><div class="stop"><div class="time food">19:00</div><div><h3>晚餐：體育館海鮮碳烤（定案）</h3><p>check in 後再去吃晚餐，19:00 開吃、7 人。體育館海鮮碳烤（嘉義市東區垂楊路 34 號），每天 17:00–01:00。海鮮碳烤＋熱炒，只點熟食、不點生魚片等生食。福芳酒食 19:00 線上不可選，已移除；這家電話訂位尚未確認（見下方訂位清單）。</p></div></div><div class="stop"><div class="time food">續攤</div><div><h3>文化路夜市</h3><p>17:00–23:30，火雞肉飯、蚵仔煎、豆花分開買、分著吃。</p></div></div>
+<img class="cover day-img" src="images/npm-south.svg" alt="故宮南院現代感的建築外觀">
+<p class="caption">故宮南院——翠玉白菜 12/8 起在 S302 展出至 2027/3/7。</p></section>
 
-<section>
-  <h2>12/28（一）｜阿里山一日遊，7 人</h2>
-  <p class="muted">私人團與森林遊樂區門票已透過 Klook 訂好（已確認、已付款；公開版不列訂單編號）。</p>
-  <img class="photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Train_at_Sacred_Tree_railway_station_2020-01-02_01.jpg/1280px-Train_at_Sacred_Tree_railway_station_2020-01-02_01.jpg" alt="阿里山神木車站的小火車">
-  <ul class="timeline">
-    <li><span class="time">08:30</span><span><b>皇品國際酒店集合出發</b>，請提前一點到大廳。</span></li>
-    <li><span class="time">上午</span><span><b>奮起湖老街</b>停留約 50 分鐘，午餐自理（可吃鐵路便當）。</span></li>
-    <li><span class="time">下午</span><span><b>阿里山森林遊樂區</b>約 2 小時 25 分：沼平、姊妹潭、木蘭園、受鎮宮、巨木棧道一帶。</span></li>
-    <li><span class="time">約 18:00</span><span>回到嘉義市區。</span></li>
-    <li><span class="time">約 18:30</span><span><b>晚餐：民主火雞肉飯</b>（嘉義市東區民族路 149 號，10:00–20:40）<br><span class="status walkin">現場候位</span></span></li>
-    <li><span class="time">19:15</span><span>先回台北的 2 位從餐廳上車前往嘉義高鐵站（約 19:35–19:40 抵達），搭 20:00 車次回台北；不逛夜市。其餘 5 位可順路逛文化路夜市（約 5 分鐘車程）。</span></li>
-  </ul>
-</section>
+<section class="card"><h2>12/28 週一　阿里山＋奮起湖</h2>
+<img class="cover day-img" src="images/fenqihu.svg" alt="奮起湖老街與鐵路便當">
+<div class="warn"><span class="pill">管制提醒</span><h3 class="serif" style="margin:8px 0">台18線施工管制，影響今天去回程</h3>
+<p>台18線 70.1K（福山路段）明隧道施工管制：2026/12/7–2027/6/22，平日 07:00–17:00，每施工 20 分鐘放行一次，例假日不管制。</p>
+<ul><li>12/27（日）例假日不管制、也不上台18；12/29 是市區行程，兩天都不受影響。</li>
+<li>只有今天 12/28（一）Klook 阿里山行程去回程會經過，單程最壞可能等約 20 分鐘。</li>
+<li>回程若等滿，會壓縮 18:00 回飯店、民主火雞肉飯晚餐，以及 19:15 送 2 人去高鐵的時間——當天提醒司機回程時間抓鬆一點。</li></ul>
+<p><a href="https://www.thb.gov.tw/News_Content_Table.aspx?n=7839&amp;sms=13275&amp;s=312144">公路局公告原文</a></p></div>
+<div class="stop"><div class="time">08:30</div><div><h3>嘉義皇品國際酒店上車</h3><p>Klook 阿里山私人包車一日遊（營運商 My Pro Guide），7 人同行，08:30 在嘉義皇品國際酒店上車，18:00 回到飯店。行程和門票都已訂好，不用再煩惱交通。</p></div></div><div class="stop"><div class="time">停留 50 分</div><div><h3>奮起湖老街</h3><p>包車行程在奮起湖停留約 50 分鐘：鐵路便當、草仔粿、檜木甜甜圈，午餐就在這裡或上山後在園區自理。</p></div></div><div class="stop"><div class="time">停留 2h25</div><div><h3>阿里山國家森林遊樂區</h3><p>園區停留約 2 小時 25 分鐘：神木、姊妹潭、森林小火車是招牌。門票已訂（7 張全票）。海拔高、12 月底清晨很冷，厚外套必帶。</p></div></div><div class="stop"><div class="time food">午餐</div><div><h3>奮起湖便當／園區自理</h3><p>這天午餐不另外訂餐廳：包車行程中在奮起湖吃鐵路便當，或到阿里山園區再自理。</p></div></div><div class="stop"><div class="time food">18:30</div><div><h3>民主火雞肉飯</h3><p>包車 18:00 回到飯店，晚餐約 18:30 回嘉義市區吃這間：嘉義市東區民族路 149 號，每天 10:00–20:40。火雞肉飯是嘉義招牌，7 人分著吃正好；先電話確認（見下方訂位清單）。7 人一起吃，但其中 2 人當晚搭 20:00 高鐵回台北，19:15 上車前往高鐵嘉義站（約 19:35–19:40 到站），夜市去不了。這段車已安排好。</p></div></div><div class="stop"><div class="time">20:00–21:39</div><div><h3>高鐵 854 次：嘉義 → 台北（2 人）</h3><p>2 人先回台北。尚未取票，出發前先取好。19:15 從民主火雞肉飯上車前往高鐵嘉義站，約 19:35–19:40 到站，不去夜市；留下 5 人續攤。這段車已安排好。</p></div></div><div class="stop"><div class="time food">續攤</div><div><h3>文化路夜市</h3><p>留下來的 5 人吃完民主火雞肉飯順路逛文化路夜市，不用再開長程車——火雞肉飯、蚵仔煎、豆花分開買、分著吃。</p></div></div></section>
 
-<section class="alert">
-  <h2>台18線施工管制提醒</h2>
-  <p>台18線 70.1K（福山路段）明隧道施工管制：2026-12-07 至 2027-06-22，平日 07:00–17:00，每 20 分鐘放行一次，假日不管制。</p>
-  <ul>
-    <li>只影響 12/28 阿里山來回車程，單程最壞可能等約 20 分鐘。</li>
-    <li>回程若延誤，會壓縮晚餐與 19:15 上車時間，時間抓鬆一點。</li>
-    <li>12/27 與 12/29 不受影響，行程不變。</li>
-  </ul>
-</section>
+<section class="card"><h2>12/29 週二　樹木園・公園散步（5 人）</h2>
+<img class="cover day-img" src="images/arboretum.svg" alt="嘉義樹木園高聳樹木夾道的林蔭步道">
+<div class="stop"><div class="time">早上</div><div><h3>行李先寄放飯店</h3><p>退房後行李先寄放在住宿的嘉義皇品國際酒店（嘉義市西區自由路 468 號），輕裝出門；晚上晚餐吃完要先回飯店拿行李，再去高鐵嘉義站，時間已排在下面。12/29 全天 5 人移動與回程拿行李的車都已安排好。</p></div></div><div class="stop"><div class="time">上午</div><div><h3>檜意森活村</h3><p>今天只剩 5 人。第一天改去北港、新港拜拜後，檜意森活村移到今天上午：全台最大的日式宿舍群，免費參觀，10:00–18:00，5 人逛一輪、買伴手禮，再去吃午餐。</p></div></div><div class="stop"><div class="time food">午餐</div><div><h3>佳園汕頭火鍋</h3><p>5 人用餐。12 月底天冷吃汕頭火鍋最適合，牛肉丸、牛舌是招牌。只能電話訂位，記得訂 5 人位（見下方清單）。吃完約 13:30 前往嘉義樹木園。</p></div></div><div class="stop"><div class="time">13:30–15:00</div><div><h3>嘉義樹木園＋嘉義公園</h3><p>佳園午餐後 5 人慢慢散步：先走樹木園的椰林大道、生態水池，再接嘉義公園（啟明路 264 號，24 小時開放）。園內順看孔廟、昭和十八史蹟資料館（公園街 42 號，10:00–18:00，週四公休、週二有開）；射日塔週一、二公休，這天只能在外面拍照，不要排入塔行程。</p></div></div><div class="stop"><div class="time food">15:00–16:30</div><div><h3>荏苒咖啡（下午茶）</h3><p>公園街 97 號，週二 9:00–17:00。逛完公園坐下來喝咖啡、吃甜點放鬆；16:40 左右出發前往晚餐餐廳，銜接約 17:00 晚餐。</p></div></div><div class="stop"><div class="time food">17:00</div><div><h3>嘉義阿岸米糕</h3><p>晚餐定案這家。16:40 左右從荏苒咖啡出發，約 17:00 開吃、18:00–18:15 吃完，5 人用餐。嘉義市西區民生北路 10 號，週二 11:00–20:00。在地老店：米糕、滷肉飯、雞肉飯、涼麵，均消約 100 元，只點熟食、不點生食。不用訂位、現場入座。</p></div></div><div class="stop"><div class="time">18:20–19:00</div><div><h3>回飯店拿行李 → 高鐵嘉義站</h3><p>18:20 從嘉義阿岸米糕出發回嘉義皇品國際酒店（嘉義市西區自由路 468 號）拿早上寄放的行李，18:40 出發前往高鐵嘉義站，約 19:00 抵達，搭 19:32 的 678 次。</p></div></div><div class="stop"><div class="time">19:32–20:59</div><div><h3>高鐵 678 次：嘉義 → 台北（5 人）</h3><p>剩下 5 人回台北。不適用手機取票，出發前先取好票。約 19:00 抵達高鐵嘉義站，時間還算寬裕。</p></div></div>
+<img class="cover day-img" src="images/hinoki.svg" alt="檜意森活村的日式木造宿舍">
+<p class="caption">檜意森活村——移到 12/29 上午，午餐前慢慢逛、先買一輪伴手禮。</p></section>
 
-<section>
-  <h2>12/29（二）｜5 人</h2>
-  <p class="muted">嘉義市區慢遊：檜意森活村、樹木園、咖啡與米糕。</p>
-  <img class="photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Chiayi_station_with_Alishan_Railway_train.JPG/1280px-Chiayi_station_with_Alishan_Railway_train.JPG" alt="嘉義車站與阿里山小火車">
-  <ul class="timeline">
-    <li><span class="time">上午</span><span>先把行李寄放飯店，再前往<b>檜意森活村</b>（室內店鋪 10:00 開，別太早到）。</span></li>
-    <li><span class="time">中午</span><span><b>午餐：佳園汕頭火鍋</b>（嘉義市西區新榮路 269 號，11:00–14:30，週一公休）<br><span class="status pending">訂位未確認</span> <span class="muted">電話訂位，尚未確認</span></span></li>
-    <li><span class="time">13:30</span><span><b>嘉義樹木園／嘉義公園</b>散步（13:30–15:00；孔廟、昭和十八；射日塔週一、二休館，只看外觀）。</span></li>
-    <li><span class="time">15:00</span><span><b>荏苒咖啡</b>（嘉義市東區公園街 97 號，15:00–16:30；16:30 後只供外帶，照原定時間離開剛好）。</span></li>
-    <li><span class="time">約 17:00</span><span><b>晚餐：嘉義阿岸米糕</b>（嘉義市西區民生北路 10 號，約 18:15 吃完）<br><span class="status walkin">現場候位</span></span></li>
-    <li><span class="time">18:20</span><span>出發回飯店領行李（約 18:35），約 19:00 抵達嘉義高鐵站，搭 19:32 車次回台北。</span></li>
-  </ul>
-</section>
+<div class="head" style="margin-top:28px"><h2>訂位清單</h2><span class="small">0／5 已處理</span></div>
+<p class="muted">12/27–28 是 7 人、12/29 是 5 人。12/27 傍晚先領行李、回皇品 check in 再吃晚餐，晚餐定案體育館海鮮碳烤 19:00、7 人，電話訂位尚未確認（福芳酒食 19:00 線上不可選，已移除）；12/29 晚餐定案嘉義阿岸米糕，不用訂位、現場入座。所有餐廳只點熟食、不點生食。</p>
+<div class="card"><div class="orange" style="font-size:12.5px">12/27（日）・午餐</div><h3 class="serif" style="font-size:18px;margin:4px 0">青松餐廳</h3><p class="small" style="margin:2px 0">雲林縣北港鎮太平路 369 號</p><p class="muted">第一天午餐選這間，就在北港，拜完朝天宮順路吃。午餐時段 11:30–14:30。早上行李維持在高鐵嘉義站寄存，北港參拜會縮短，可能約 11:45 才到，預計約 11:45–13:00 用餐；7 人一桌，電話訂位時先告知店家可能約 11:45 晚到。</p><div class="status"><button class="on">待處理</button><button>已訂位</button><button>已確認</button></div></div><div class="card"><div class="orange" style="font-size:12.5px">12/27（日）・晚餐・定案</div><h3 class="serif" style="font-size:18px;margin:4px 0">體育館海鮮碳烤</h3><p class="small" style="margin:2px 0">嘉義市東區垂楊路 34 號</p><p class="muted">12/27 晚餐定案這家（福芳酒食 19:00 線上不可選，已移除）。傍晚順序：故宮南院逛到約 17:30 → 約 17:40 高鐵嘉義站領寄存行李 → 約 18:10 皇品國際酒店 check in 放行李 → 18:40 出發，晚餐 19:00。每天 17:00–01:00，訂位時間 19:00、7 人，海鮮碳烤＋熱炒，只點熟食、不點生魚片等生食。電話訂位尚未確認。</p><div class="status"><button class="on">待處理</button><button>已訂位</button><button>已確認</button></div></div><div class="card"><div class="orange" style="font-size:12.5px">12/28（一）・晚餐</div><h3 class="serif" style="font-size:18px;margin:4px 0">民主火雞肉飯</h3><p class="small" style="margin:2px 0">嘉義市東區民族路 149 號</p><p class="muted">第二天晚餐改吃這間。Klook 阿里山包車 18:00 回到嘉義皇品國際酒店，晚餐約 18:30 回市區吃。每天 10:00–20:40，火雞肉飯是嘉義招牌，7 人分著吃；先電話確認營業與候位狀況。7 人一起吃，但 2 名當晚搭 20:00 高鐵 854 次回台北的人 19:15 上車前往高鐵嘉義站（約 19:35–19:40 到站）、夜市去不了，留下 5 人再順路逛文化路夜市。這段車已安排好。</p><div class="status"><button class="on">待處理</button><button>已訂位</button><button>已確認</button></div></div><div class="card"><div class="orange" style="font-size:12.5px">12/29（二）・午餐</div><h3 class="serif" style="font-size:18px;margin:4px 0">佳園汕頭火鍋</h3><p class="small" style="margin:2px 0">嘉義市新榮路 269 號</p><p class="muted">12/29 只剩 5 人，訂 5 人位。只能電話訂位。週一公休、週二有開，11:00–14:30、17:00–22:00。牛肉丸、牛舌是招牌。</p><div class="status"><button class="on">待處理</button><button>已訂位</button><button>已確認</button></div></div><div class="card"><div class="orange" style="font-size:12.5px">12/29（二）・晚餐・不用訂位</div><h3 class="serif" style="font-size:18px;margin:4px 0">嘉義阿岸米糕</h3><p class="small" style="margin:2px 0">嘉義市西區民生北路 10 號</p><p class="muted">12/29 晚餐定案這家，5 人約 17:00 吃、18:00–18:15 吃完。週二 11:00–20:00，在地老店：米糕、滷肉飯、雞肉飯、涼麵，均消約 100 元，只點熟食、不點生食。不用訂位、現場入座。18:20 出發回皇品拿行李，18:40 出發去高鐵、約 19:00 到站。</p><div class="status"><button class="on">待處理</button><button>已訂位</button><button>已確認</button></div></div>
 
-<section>
-  <h2>收藏備選（不改已定行程）</h2>
-  <p class="muted">來自 Google 地圖收藏的嘉義地點，只當備選，不更動上面已定行程與餐廳。</p>
-  <h3>市區可當備選</h3>
-  <ul>
-    <li><b>黃記涼麵涼圓</b>（嘉義市東區興中街 6 號，週一公休）：12/29 下午小吃備選。</li>
-    <li><b>串亦燒-嘉義保安店</b>（嘉義市西區保安四路 1 號，17:00–00:30）：晚餐後續攤備選，點熟食串燒，避開生食。</li>
-  </ul>
-  <h3>這次不建議硬排</h3>
-  <ul>
-    <li><b>東石港漁市場</b>：在東石沿海，與這次市區／阿里山動線不順。</li>
-    <li><b>阿元師魚湯·海鮮小吃</b>：位置待確認，先不硬排。</li>
-  </ul>
-</section>
-
-<section>
-  <h2>天氣與打包</h2>
-  <p class="muted">2026-12-22 預報，出發前可能再變。</p>
-  <ul>
-    <li><b>嘉義市區：</b>12/27 多雲 19/11°C、12/28 晴 22/15°C、12/29 多雲 24/15°C，三天降雨機率低，薄外套夠了。</li>
-    <li><b>阿里山（12/28）：</b>晴，高溫約 10°C、低溫約 3°C，體感更冷；市區與山上差約 12°C。</li>
-    <li><b>打包結論：</b>厚外套、圍巾帽子主要為 12/28 阿里山帶，穿好走的鞋；其餘兩天不用穿太厚。</li>
-  </ul>
-</section>
-
-<footer>
-  <p>公開分享版：不含取票代碼、電話與訂單編號。訂位標示「未確認」代表尚未完成訂位，不要當成已訂好。</p>
-  <p>文字版：<a href="travel-planning/chiayi-2026-12-27-29.md">travel-planning/chiayi-2026-12-27-29.md</a>。照片來源：Wikimedia Commons。</p>
-</footer>
+<div class="head" style="margin-top:28px"><h2>收藏備選（不改已定行程）</h2><span class="small">Google 地圖收藏・嘉義</span></div>
+<p class="muted">這是從你的 Google 地圖收藏裡挑出地區為嘉義的地點，當作臨時想加點、續攤時的備選。已定的行程、餐廳和訂位清單都不變，要不要去現場再決定。</p>
+<div class="grid">
+<div class="card dashed"><div class="head"><h3 class="serif" style="margin:0">黃記涼麵涼圓</h3><span class="pill sub">想去的地點</span></div>
+<p class="muted">嘉義市東區興中街 6 號，文化公園旁。週日、週二 09:00–18:00，週一公休（營業時間出發前再確認）。</p>
+<p>適合：12/29 下午荏苒咖啡後、晚餐前的小吃備選；12/28 週一公休，不要排那天。</p></div>
+<div class="card dashed"><div class="head"><h3 class="serif" style="margin:0">串亦燒-嘉義保安店</h3><span class="pill sub">想去的地點</span></div>
+<p class="muted">嘉義市西區保安四路 1 號，17:00–00:30。</p>
+<p>適合：12/27 或 12/28 晚餐後續攤的宵夜備選；點熟食串燒，避開生食。</p></div>
 </div>
-</body>
-</html>
+<div class="card" style="background:var(--sub)"><h3 class="serif" style="margin-top:0">這次不建議硬排</h3>
+<ul><li>東石港漁市場（喜愛的地點）：在東石沿海，和這次市區／阿里山動線不順。</li>
+<li>阿元師魚湯·海鮮小吃（喜愛的地點）：查不到確切位置，先不硬排。</li></ul>
+<p>這兩個留到下次嘉義行再確認。</p></div>
+
+<div class="head" style="margin-top:28px"><h2>住宿與飲食限制</h2><span class="small">住宿已確認・飲食限制已填 1／1</span></div>
+<p class="muted">住宿已確認是嘉義皇品國際酒店（嘉義市西區自由路 468 號）：12/28 的 Klook 包車 08:30 就在飯店上車，12/29 行李寄放、回程拿行李的時間都照這間排好了，不用再調整。飲食限制也已填好。</p>
+<div class="card"><label>住宿（已確認）</label><input value="嘉義皇品國際酒店" placeholder="嘉義皇品國際酒店（嘉義市西區自由路 468 號）">
+<label>飲食限制</label><input value="無" placeholder="素食／不吃牛／海鮮過敏…沒有就寫「無」">
+<button class="btn" style="margin-top:16px">儲存</button></div>
+
+<p class="small" style="margin-top:28px">提醒：高鐵票出發前先取好（去程與 12/29 回程不適用手機取票）；12/27–29 三天用車都已安排好，12/27 10:13 到高鐵嘉義站後行李維持高鐵寄存、寄好再上車前往北港，北港參拜縮短、青松午餐可能約 11:45 到（訂位時先告知）；阿里山 12 月底清晨很冷，厚外套必帶；12/28 包車 08:30 在嘉義皇品國際酒店上車，別遲到，晚上回台北的 2 人 19:15 上車去高鐵嘉義站（約 19:35–19:40 到站）；12/27 晚餐定案體育館海鮮碳烤 19:00、7 人，電話訂位尚未確認，只點熟食不點生魚片；12/29 行李早上先寄放嘉義皇品國際酒店，晚餐定案嘉義阿岸米糕（5 人，約 17:00 開吃、不用訂位現場入座）、18:00–18:15 吃完、18:20 出發回皇品拿行李、18:40 出發去高鐵，約 19:00 到高鐵嘉義站。</p>
+</div><script>document.querySelectorAll("[data-toggle]").forEach(b=>b.onclick=()=>document.getElementById(b.dataset.toggle).classList.toggle("open"));document.querySelectorAll(".status").forEach(s=>s.querySelectorAll("button").forEach(b=>b.onclick=()=>{s.querySelectorAll("button").forEach(x=>x.classList.remove("on"));b.classList.add("on")}));var c=document.getElementById("count");if(c){var d=Math.ceil((new Date("2026-12-27T00:00:00+08:00")-new Date())/864e5);c.innerHTML=d>0?"<b>"+d+"</b><span>天後出發</span>":"<b>GO</b><span>旅途中</span>"}</script></body></html>

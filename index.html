@@ -1,50 +1,58 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>旅遊規劃</title>
-<meta name="description" content="旅遊規劃：地點與行程">
-<style>
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:#f6f3ec;color:#263238;line-height:1.6}
-.wrap{max-width:960px;margin:0 auto;padding:24px 16px 48px}
-.hero{border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.08)}
-.hero img{width:100%;height:320px;object-fit:cover;display:block}
-.hero .body{padding:24px}
-h1{margin:0 0 8px;font-size:2rem}h2{margin:32px 0 12px}
-.muted{color:#607d8b}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.07);text-decoration:none;color:inherit;display:block}
-.card img{width:100%;height:180px;object-fit:cover;display:block}.card .body{padding:16px}
-.tag{display:inline-block;background:#e8f3ee;color:#176b4d;border-radius:999px;padding:2px 10px;font-size:.85rem;margin-right:6px}
-footer{margin-top:40px;color:#78909c;font-size:.9rem}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <section class="hero">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/阿里山小火車_Alishan_Forest_Train_-_panoramio.jpg/1280px-阿里山小火車_Alishan_Forest_Train_-_panoramio.jpg" alt="阿里山森林小火車">
-    <div class="body">
-      <h1>旅遊規劃</h1>
-      <p class="muted">先選地點，再選行程。同一地點可以有多趟行程，全部保留。</p>
-    </div>
-  </section>
-
-  <h2>嘉義</h2>
-  <div class="grid">
-    <a class="card" href="chiayi-2026-12-27-29.html">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Southern_Branch_of_the_National_Palace_Museum_main_building_and_zhimei_bridge.jpg/1280px-Southern_Branch_of_the_National_Palace_Museum_main_building_and_zhimei_bridge.jpg" alt="故宮南院">
-      <div class="body">
-        <span class="tag">2026/12/27–29</span><span class="tag">7 人</span>
-        <h3>七人嘉義行</h3>
-        <p>北港・新港・故宮南院、阿里山一日遊、嘉義市區美食與檜意森活村。</p>
-        <p class="muted">12/27 共 7 人，12/28 其中 2 人先回台北，12/29 剩 5 人。</p>
-      </div>
-    </a>
-  </div>
-
-  <footer>
-    <p>公開分享版：不含取票代碼、電話與訂單編號。文字版見 <a href="travel-planning/README.md">travel-planning/</a>。照片來源：Wikimedia Commons。</p>
-  </footer>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>旅遊規劃</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet"><style>
+:root{--bg:#f4f3ee;--card:#fffefb;--text:#1c2420;--muted:#5f6d64;--border:#dddcd2;--primary:#14342b;--on-primary:#f4f3ee;--food:#c65d2e;--warn:#b45309;--warn-bg:#fdf3e3;--sub:#ecebe3}
+@media(prefers-color-scheme:dark){:root{--bg:#101613;--card:#1a211d;--text:#eceee9;--muted:#9fb0a4;--border:#2e3831;--primary:#7fc8a9;--on-primary:#0e241b;--food:#e08a5a;--warn:#f0b35e;--warn-bg:#2b2113;--sub:#232b26}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;font-size:14px;line-height:1.65}
+.wrap{max-width:768px;margin:0 auto;padding:24px 16px 48px}
+h1,h2,h3,.serif{font-family:"Noto Serif TC","Songti TC",serif}
+h1{font-size:30px;margin:8px 0}h2{font-size:24px;margin:0}
+.small{font-size:12.5px;color:var(--muted)}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;margin:16px 0}
+.btn{display:block;width:100%;background:var(--primary);color:var(--on-primary);border:none;border-radius:999px;padding:14px;font-size:15px;font-weight:600;cursor:pointer;text-align:center;text-decoration:none}
+.pill{display:inline-block;background:var(--primary);color:var(--on-primary);border-radius:999px;padding:3px 12px;font-size:12px;font-weight:600}
+.pill.sub{background:var(--sub);color:var(--muted)}
+.back{display:inline-block;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:6px 14px;color:var(--text);text-decoration:none;font-size:13px}
+img.cover{width:100%;object-fit:cover;display:block}
+.place-card{padding:0;overflow:hidden}.place-card img{height:144px}.place-body{padding:18px 20px}
+.grid{display:grid;gap:16px}@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+form.add{display:none;margin-top:16px}form.add.open{display:block}
+label{display:block;font-size:13px;color:var(--muted);margin:12px 0 4px}
+input{width:100%;padding:11px 12px;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text);font-size:14px}
+.row{display:flex;gap:10px;margin-top:16px}.row .btn{flex:1}.btn.ghost{background:var(--sub);color:var(--text)}
+.hero{position:relative;border-radius:16px;overflow:hidden;margin:16px 0}.hero img{height:256px}@media(min-width:640px){.hero img{height:320px}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.72))}
+.hero .cap{position:absolute;left:20px;right:20px;bottom:16px;color:#fff}
+.hero .cap h1{font-size:36px;font-weight:900;margin:2px 0}
+.count{position:absolute;top:14px;right:14px;background:rgba(0,0,0,.45);color:#fff;border-radius:14px;padding:8px 14px;text-align:center}
+.count b{font-size:26px;display:block;line-height:1.1}.count span{font-size:11px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+table{width:100%;border-collapse:collapse}td{padding:8px 0;border-bottom:1px solid var(--border);vertical-align:top}tr:last-child td{border:none}
+.orange{color:var(--food);font-weight:700}
+.day-img{height:176px;border-radius:16px;margin:14px 0}@media(min-width:640px){.day-img{height:224px}}
+.stop{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--border)}.stop:last-child{border:none}
+.time{width:96px;flex:none;font-size:13px;font-weight:700;color:var(--muted)}.time.food{color:var(--food)}
+.stop h3{font-size:16px;font-weight:600;margin:0 0 3px}.stop p{margin:0;color:var(--muted)}
+.caption{font-size:12px;color:var(--muted);margin-top:6px}
+.warn{background:var(--warn-bg);border:1px solid var(--warn);border-radius:16px;padding:18px 20px;margin:16px 0}
+.warn .pill{background:var(--warn);color:#fff}
+.kv{display:flex;gap:14px;padding:7px 0}.kv b{width:80px;flex:none;color:var(--muted);font-weight:600}
+.status{display:flex;gap:8px;margin-top:14px}.status button{flex:1;padding:9px;border-radius:999px;border:1px solid var(--border);background:var(--sub);color:var(--muted);cursor:pointer;font-size:13px}
+.status button.on{background:var(--primary);color:var(--on-primary);border-color:var(--primary);font-weight:700}
+.dashed{border-style:dashed}
+a{color:var(--food)}
+</style></head><body><div class="wrap">
+<h1>要去哪裡？</h1>
+<p class="muted">先選地點，再看那個地點的行程。同一個地點可以有很多次行程，每一趟都保留下來，不會互相覆蓋。</p>
+<div class="grid">
+<a href="chiayi.html" style="text-decoration:none;color:inherit"><div class="card place-card">
+<img class="cover" src="images/alishan.svg" alt="阿里山森林小火車穿過高聳的杉木林">
+<div class="place-body"><div class="head"><span class="serif" style="font-size:24px;font-weight:700">嘉義</span><span class="pill">1 趟行程</span></div>
+<p class="muted" style="margin:4px 0">阿里山・故宮南院・市區餐廳</p>
+<p style="margin:4px 0">嘉義之旅・七人行・2026/12/27 – 2026/12/29</p></div></div></a>
 </div>
-</body>
-</html>
+<button class="btn" data-toggle="addPlace">＋ 新增地點</button>
+<form class="add card" id="addPlace" onsubmit="return false"><h2 style="font-size:20px">新增地點</h2>
+<label>地點名稱</label><input placeholder="例如：台南、宜蘭、京都">
+<label>一句話介紹（可留空）</label><input placeholder="例如：小吃・老街・溫泉">
+<div class="row"><button class="btn">新增地點</button><button class="btn ghost" data-toggle="addPlace">取消</button></div></form>
+</div><script>document.querySelectorAll("[data-toggle]").forEach(b=>b.onclick=()=>document.getElementById(b.dataset.toggle).classList.toggle("open"));document.querySelectorAll(".status").forEach(s=>s.querySelectorAll("button").forEach(b=>b.onclick=()=>{s.querySelectorAll("button").forEach(x=>x.classList.remove("on"));b.classList.add("on")}));var c=document.getElementById("count");if(c){var d=Math.ceil((new Date("2026-12-27T00:00:00+08:00")-new Date())/864e5);c.innerHTML=d>0?"<b>"+d+"</b><span>天後出發</span>":"<b>GO</b><span>旅途中</span>"}</script></body></html>

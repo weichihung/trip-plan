@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>嘉義｜旅遊規劃</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet"><style>
+:root{--bg:#f4f3ee;--card:#fffefb;--text:#1c2420;--muted:#5f6d64;--border:#dddcd2;--primary:#14342b;--on-primary:#f4f3ee;--food:#c65d2e;--warn:#b45309;--warn-bg:#fdf3e3;--sub:#ecebe3}
+@media(prefers-color-scheme:dark){:root{--bg:#101613;--card:#1a211d;--text:#eceee9;--muted:#9fb0a4;--border:#2e3831;--primary:#7fc8a9;--on-primary:#0e241b;--food:#e08a5a;--warn:#f0b35e;--warn-bg:#2b2113;--sub:#232b26}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;font-size:14px;line-height:1.65}
+.wrap{max-width:768px;margin:0 auto;padding:24px 16px 48px}
+h1,h2,h3,.serif{font-family:"Noto Serif TC","Songti TC",serif}
+h1{font-size:30px;margin:8px 0}h2{font-size:24px;margin:0}
+.small{font-size:12.5px;color:var(--muted)}.muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;margin:16px 0}
+.btn{display:block;width:100%;background:var(--primary);color:var(--on-primary);border:none;border-radius:999px;padding:14px;font-size:15px;font-weight:600;cursor:pointer;text-align:center;text-decoration:none}
+.pill{display:inline-block;background:var(--primary);color:var(--on-primary);border-radius:999px;padding:3px 12px;font-size:12px;font-weight:600}
+.pill.sub{background:var(--sub);color:var(--muted)}
+.back{display:inline-block;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:6px 14px;color:var(--text);text-decoration:none;font-size:13px}
+img.cover{width:100%;object-fit:cover;display:block}
+.place-card{padding:0;overflow:hidden}.place-card img{height:144px}.place-body{padding:18px 20px}
+.grid{display:grid;gap:16px}@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+form.add{display:none;margin-top:16px}form.add.open{display:block}
+label{display:block;font-size:13px;color:var(--muted);margin:12px 0 4px}
+input{width:100%;padding:11px 12px;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text);font-size:14px}
+.row{display:flex;gap:10px;margin-top:16px}.row .btn{flex:1}.btn.ghost{background:var(--sub);color:var(--text)}
+.hero{position:relative;border-radius:16px;overflow:hidden;margin:16px 0}.hero img{height:256px}@media(min-width:640px){.hero img{height:320px}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.72))}
+.hero .cap{position:absolute;left:20px;right:20px;bottom:16px;color:#fff}
+.hero .cap h1{font-size:36px;font-weight:900;margin:2px 0}
+.count{position:absolute;top:14px;right:14px;background:rgba(0,0,0,.45);color:#fff;border-radius:14px;padding:8px 14px;text-align:center}
+.count b{font-size:26px;display:block;line-height:1.1}.count span{font-size:11px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+table{width:100%;border-collapse:collapse}td{padding:8px 0;border-bottom:1px solid var(--border);vertical-align:top}tr:last-child td{border:none}
+.orange{color:var(--food);font-weight:700}
+.day-img{height:176px;border-radius:16px;margin:14px 0}@media(min-width:640px){.day-img{height:224px}}
+.stop{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--border)}.stop:last-child{border:none}
+.time{width:96px;flex:none;font-size:13px;font-weight:700;color:var(--muted)}.time.food{color:var(--food)}
+.stop h3{font-size:16px;font-weight:600;margin:0 0 3px}.stop p{margin:0;color:var(--muted)}
+.caption{font-size:12px;color:var(--muted);margin-top:6px}
+.warn{background:var(--warn-bg);border:1px solid var(--warn);border-radius:16px;padding:18px 20px;margin:16px 0}
+.warn .pill{background:var(--warn);color:#fff}
+.kv{display:flex;gap:14px;padding:7px 0}.kv b{width:80px;flex:none;color:var(--muted);font-weight:600}
+.status{display:flex;gap:8px;margin-top:14px}.status button{flex:1;padding:9px;border-radius:999px;border:1px solid var(--border);background:var(--sub);color:var(--muted);cursor:pointer;font-size:13px}
+.status button.on{background:var(--primary);color:var(--on-primary);border-color:var(--primary);font-weight:700}
+.dashed{border-style:dashed}
+a{color:var(--food)}
+</style></head><body><div class="wrap">
+<a class="back" href="index.html">← 所有地點</a>
+<h1>嘉義</h1><p class="muted" style="margin:2px 0">阿里山・故宮南院・市區餐廳</p>
+<p class="small">共 1 趟行程，每一趟都保留下來。點一趟行程看完整規劃。</p>
+<a href="chiayi-2026-12-27-29.html" style="text-decoration:none;color:inherit"><div class="card">
+<div class="head"><span class="small">第 1 趟</span><span class="orange">2026/12/27 – 2026/12/29</span></div>
+<h2 style="font-size:20px;margin:8px 0 4px">嘉義之旅・七人行</h2>
+<p style="margin:2px 0">7 人（12/29 為 5 人）</p>
+<p class="muted" style="margin:2px 0">北港・新港拜拜、故宮南院看翠玉白菜、阿里山＋奮起湖、市區餐廳</p>
+</div></a>
+<p style="text-align:right"><a href="#" onclick="return false" class="small">刪除這趟行程</a></p>
+<button class="btn" data-toggle="addTrip">＋ 在嘉義新增一趟行程</button>
+<form class="add card" id="addTrip" onsubmit="return false"><h2 style="font-size:20px">新增行程</h2>
+<label>行程標題</label><input placeholder="例如：嘉義二日遊">
+<label>開始日期</label><input type="date"><label>結束日期</label><input type="date">
+<label>人數（可留空）</label><input placeholder="例如：4 人">
+<label>一句話摘要（可留空）</label><input placeholder="例如：老街・夜市・溫泉">
+<div class="row"><button class="btn">建立行程</button><button class="btn ghost" data-toggle="addTrip">取消</button></div></form>
+</div><script>document.querySelectorAll("[data-toggle]").forEach(b=>b.onclick=()=>document.getElementById(b.dataset.toggle).classList.toggle("open"));document.querySelectorAll(".status").forEach(s=>s.querySelectorAll("button").forEach(b=>b.onclick=()=>{s.querySelectorAll("button").forEach(x=>x.classList.remove("on"));b.classList.add("on")}));var c=document.getElementById("count");if(c){var d=Math.ceil((new Date("2026-12-27T00:00:00+08:00")-new Date())/864e5);c.innerHTML=d>0?"<b>"+d+"</b><span>天後出發</span>":"<b>GO</b><span>旅途中</span>"}</script></body></html>
